@@ -8,8 +8,8 @@
 ## 👨‍💻 About Kartik Vairagade
 
 * **Role:** Full-Stack Java & Web Developer | MCA Candidate
-* **Education:** Master of Computer Applications (MCA) in Computer Science at GH Raisoni Skill Tech University, Nagpur; B.Sc. (2024)
-* **Industry Experience:** Web Developer Intern at India Active Software Inc. (Nagpur)
+* **Education:** Master of Computer Applications (MCA) in Computer Science at GH Raisoni Skill Tech University, Nagpur (CGPA: 9.32); B.Sc. (2024)
+* **Industry Experience:** Web Developer Intern at Confederation Of Indian Innovators And Incubators (Aug 2024 – Apr 2025)
 * **Location:** Nagpur, Maharashtra, India
 * **GitHub:** [@kartikvairagade1122-sketch](https://github.com/kartikvairagade1122-sketch)
 * **LinkedIn:** [linkedin.com/in/kartik-vairagade](https://www.linkedin.com/in/kartik-vairagade/)
