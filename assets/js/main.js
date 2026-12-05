@@ -112,22 +112,28 @@
   });
 
   /* ==========================================================================
-     3. TECHNICAL SKILLS CATEGORY FILTERING
+     3. TECHNICAL SKILLS & PROJECTS CATEGORY FILTERING
      ========================================================================== */
-  $('.skill-filter-btn').on('click', function () {
-    $('.skill-filter-btn').removeClass('active');
-    $(this).addClass('active');
+  function setupCategoryFilter(sectionSelector, cardSelector, filterAttr, cardAttr) {
+    const $buttons = $(`${sectionSelector} .skill-filter-btn`);
+    const $cards = $(cardSelector);
 
-    const filterVal = $(this).data('filter');
-    const $cards = $('.skill-card');
+    $buttons.on('click', function () {
+      $buttons.removeClass('active');
+      $(this).addClass('active');
 
-    if (filterVal === 'all') {
-      $cards.stop().fadeIn(300);
-    } else {
-      $cards.stop().hide();
-      $(`.skill-card[data-category*="${filterVal}"]`).fadeIn(300);
-    }
-  });
+      const filterVal = $(this).attr(`data-${filterAttr}`);
+      if (filterVal === 'all') {
+        $cards.stop().fadeIn(300);
+      } else {
+        $cards.stop().hide();
+        $(`${cardSelector}[${cardAttr}*="${filterVal}"]`).fadeIn(300);
+      }
+    });
+  }
+
+  setupCategoryFilter('#skills', '.skill-card', 'filter', 'data-category');
+  setupCategoryFilter('#projects', '.project-card', 'project-filter', 'data-project-category');
 
   /* ==========================================================================
      4. 1-CLICK CLIPBOARD COPY HELPERS

@@ -23,7 +23,7 @@
 2. **Interactive ScrollSpy & Dynamic Navbar:** Automatically updates active navigation pills and changes blur opacity as the visitor scrolls through sections.
 3. **Verified Skill Taxonomy & Filter:** Filter skills dynamically across Programming Languages, Java Ecosystem, Backend, Frontend, and Tools without page reloads.
 4. **Interactive 3D Card Hover Tilts:** Subtle perspective tilt micro-interactions that gracefully respect `prefers-reduced-motion` settings for accessibility.
-5. **Authentic Project Showcase:** Detailed presentations for the 3 verified projects with tech stacks, architecture descriptions, and detailed preview modals.
+5. **Authentic Project Showcase:** Detailed presentations and category filters for 5 verified projects (**NORTH & NOON E-Commerce**, **SAATH Location Sharing**, **Smart Spend Finance Manager**, **Walmart eCommerce Clone**, and **Vendor Registration Portal**) with tech stacks, GitHub/live demo links, and preview modals.
 6. **Real-time Validated Contact Form:** Full client-side validation (regex email verification, minimum character counts, dynamic character counter, and direct mail dispatch) with instant feedback alerts and toast notifications.
 7. **1-Click Clipboard Utilities:** Quick copy buttons for email, phone, and links with animated toast confirmations.
 8. **Responsive Cross-Device Architecture:** Flawlessly adapted for ultra-wide desktop monitors, standard laptops, tablets, and mobile smartphones.
@@ -65,9 +65,11 @@ Portfolio/
     │   ├── kartik.jpg               # Professional headshot portrait
     │   ├── favicon.svg              # Custom <KV/> geometric developer monogram
     │   └── projects/                # Visual SVG architecture previews
-    │       ├── vendor-portal.svg    # Vendor Registration Portal mockup
+    │       ├── north-and-noon.svg   # NORTH & NOON E-Commerce mockup
+    │       ├── saath-location.svg   # SAATH Location Sharing mockup
+    │       ├── smart-spend.svg      # Smart Spend JavaFX + Spring Boot mockup
     │       ├── walmart-clone.svg    # Walmart eCommerce Clone mockup
-    │       └── smart-spend.svg      # Smart Spend JavaFX Desktop mockup
+    │       └── vendor-portal.svg    # Vendor Registration Portal mockup
     │
     └── docs/
         └── Kartik_Vairagade_Resume.pdf  # Verified resume document for download

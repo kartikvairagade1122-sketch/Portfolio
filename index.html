@@ -552,51 +552,143 @@
         </span>
         <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
         <p class="section-subtitle">
-          Genuine systems built using Java, PHP, MySQL, JavaScript, and Bootstrap.
+          Production-grade Java, Spring Boot, Full-Stack Web, and Cloud applications built and verified end-to-end.
         </p>
       </div>
 
+      <!-- Project Filter Tabs -->
+      <div class="skills-filter-nav">
+        <button type="button" class="skill-filter-btn project-filter-btn active" data-project-filter="all">All Projects (5)</button>
+        <button type="button" class="skill-filter-btn project-filter-btn" data-project-filter="java">Java &amp; Spring Boot</button>
+        <button type="button" class="skill-filter-btn project-filter-btn" data-project-filter="web">Full-Stack &amp; Web</button>
+      </div>
+
       <div class="projects-grid">
-        <!-- Project 1: Vendor Registration Portal -->
-        <div class="glass-card project-card tilt-card">
+        <!-- Project 1: NORTH & NOON E-Commerce -->
+        <div class="glass-card project-card tilt-card" data-project-category="java web">
           <div class="project-media-wrapper">
-            <img src="assets/img/projects/vendor-portal.svg" alt="Vendor Registration Portal Architecture" class="project-media-img">
-            <span class="project-category-overlay">Web Platform</span>
-            <span class="project-date-overlay">Oct 2024</span>
+            <img src="assets/img/projects/north-and-noon.svg" alt="NORTH &amp; NOON Full-Stack E-Commerce Platform" class="project-media-img">
+            <span class="project-category-overlay">Full-Stack E-Commerce</span>
+            <span class="project-date-overlay">Nov 2026</span>
           </div>
           <div class="project-body">
-            <h3 class="project-title">Vendor Registration Portal</h3>
+            <h3 class="project-title">NORTH &amp; NOON — E-Commerce</h3>
             <p class="project-description">
-              Engineered a secure, responsive vendor onboarding interface designed to capture and validate multi-step commercial data with high integrity.
+              Enterprise fashion &amp; lifestyle e-commerce platform pairing a Spring Boot 3 REST API and React 18 storefront with authoritative server-side pricing.
             </p>
 
             <ul class="project-features-list">
-              <li>Robust client-side validation rules for error prevention.</li>
-              <li>Real-time input error handling and instant feedback loops.</li>
-              <li>Accessible Bootstrap grid adaptable across desktop and mobile.</li>
+              <li>ACID <code>@Transactional</code> checkout with <code>@Version</code> optimistic stock locking.</li>
+              <li>Spring Security 6 stateless JWT auth, BCrypt &amp; IDOR protection.</li>
+              <li>17-table 3NF MySQL schema with Flyway migrations &amp; Admin KPI portal.</li>
             </ul>
 
             <div class="project-tech-stack">
-              <span class="project-tech-pill">HTML5</span>
-              <span class="project-tech-pill">CSS3</span>
-              <span class="project-tech-pill">JavaScript</span>
-              <span class="project-tech-pill">Bootstrap</span>
+              <span class="project-tech-pill">Java 17</span>
+              <span class="project-tech-pill">Spring Boot 3</span>
+              <span class="project-tech-pill">Spring Security</span>
+              <span class="project-tech-pill">MySQL 8</span>
+              <span class="project-tech-pill">Flyway</span>
+              <span class="project-tech-pill">React 18</span>
             </div>
 
             <div class="project-footer-actions">
-              <a href="https://github.com/kartikvairagade1122-sketch" target="_blank" rel="noopener noreferrer" class="btn-custom btn-secondary-custom flex-grow-1">
+              <a href="https://github.com/kartikvairagade1122-sketch/north-and-noon-ecommerce" target="_blank" rel="noopener noreferrer" class="btn-custom btn-secondary-custom flex-grow-1">
                 <i class="bi bi-github"></i>
                 <span>View Source</span>
               </a>
-              <button type="button" class="btn-icon" data-bs-toggle="modal" data-bs-target="#projectModal1" title="Project Details">
+              <button type="button" class="btn-icon" data-bs-toggle="modal" data-bs-target="#projectModal4" title="Project Details">
                 <i class="bi bi-info-circle-fill"></i>
               </button>
             </div>
           </div>
         </div>
 
-        <!-- Project 2: Walmart eCommerce Website Clone -->
-        <div class="glass-card project-card tilt-card">
+        <!-- Project 2: SAATH Location Sharing -->
+        <div class="glass-card project-card tilt-card" data-project-category="web">
+          <div class="project-media-wrapper">
+            <img src="assets/img/projects/saath-location.svg" alt="SAATH Simple Location Sharing Web App" class="project-media-img">
+            <span class="project-category-overlay">Web App &bull; Live</span>
+            <span class="project-date-overlay">Dec 2026</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">SAATH — Location Sharing</h3>
+            <p class="project-description">
+              Accessibility-first, zero-budget family location-sharing web app enabling elderly members to share GPS coordinates with one large tap.
+            </p>
+
+            <ul class="project-features-list">
+              <li>1-tap elderly screen with English &amp; Hindi Web Speech API voice guidance.</li>
+              <li>One-Time &amp; Live <code>watchPosition()</code> modes on Leaflet + OpenStreetMap.</li>
+              <li>SHA-256 invite token security, Firebase Anonymous Auth &amp; Firestore Rules.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="project-tech-pill">HTML5</span>
+              <span class="project-tech-pill">CSS3</span>
+              <span class="project-tech-pill">JavaScript</span>
+              <span class="project-tech-pill">Bootstrap 5</span>
+              <span class="project-tech-pill">Leaflet.js</span>
+              <span class="project-tech-pill">Firebase</span>
+            </div>
+
+            <div class="project-footer-actions">
+              <a href="https://saath-location-sharing.web.app/" target="_blank" rel="noopener noreferrer" class="btn-custom btn-primary-custom flex-grow-1">
+                <i class="bi bi-box-arrow-up-right"></i>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/kartikvairagade1122-sketch/saath-location-sharing" target="_blank" rel="noopener noreferrer" class="btn-icon" title="View GitHub Repository">
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <button type="button" class="btn-icon" data-bs-toggle="modal" data-bs-target="#projectModal5" title="Project Details">
+                <i class="bi bi-info-circle-fill"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Smart Spend -->
+        <div class="glass-card project-card tilt-card" data-project-category="java">
+          <div class="project-media-wrapper">
+            <img src="assets/img/projects/smart-spend.svg" alt="Smart Spend Personal Finance Management System" class="project-media-img">
+            <span class="project-category-overlay">JavaFX + Spring Boot</span>
+            <span class="project-date-overlay">May 2026</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Smart Spend – Finance Manager</h3>
+            <p class="project-description">
+              Multi-user personal finance system engineered with a decoupled 3-tier architecture: JavaFX 21 Desktop Client, Spring Boot 3 REST API, and MySQL 8.
+            </p>
+
+            <ul class="project-features-list">
+              <li>Native Indian Rupee (<code>₹</code>) Lakhs/Crores formatting with <code>BigDecimal</code> precision.</li>
+              <li>Dual-token JWT auth &amp; strict anti-IDOR multi-tenant data isolation.</li>
+              <li>Real-time dashboard charts, category budget alerts &amp; CSV report export.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="project-tech-pill">Java 17</span>
+              <span class="project-tech-pill">JavaFX 21</span>
+              <span class="project-tech-pill">Spring Boot 3</span>
+              <span class="project-tech-pill">Spring Security</span>
+              <span class="project-tech-pill">MySQL 8</span>
+              <span class="project-tech-pill">Flyway</span>
+            </div>
+
+            <div class="project-footer-actions">
+              <a href="https://github.com/kartikvairagade1122-sketch/smart-spend-finance-manager" target="_blank" rel="noopener noreferrer" class="btn-custom btn-secondary-custom flex-grow-1">
+                <i class="bi bi-github"></i>
+                <span>View Source</span>
+              </a>
+              <button type="button" class="btn-icon" data-bs-toggle="modal" data-bs-target="#projectModal3" title="Project Details">
+                <i class="bi bi-info-circle-fill"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Walmart eCommerce Website Clone -->
+        <div class="glass-card project-card tilt-card" data-project-category="web">
           <div class="project-media-wrapper">
             <img src="assets/img/projects/walmart-clone.svg" alt="Walmart eCommerce Website Clone Preview" class="project-media-img">
             <span class="project-category-overlay">eCommerce Web App</span>
@@ -625,7 +717,7 @@
             <div class="project-footer-actions">
               <a href="https://github.com/kartikvairagade1122-sketch" target="_blank" rel="noopener noreferrer" class="btn-custom btn-secondary-custom flex-grow-1">
                 <i class="bi bi-github"></i>
-                <span>View Source</span>
+                <span>GitHub Profile</span>
               </a>
               <button type="button" class="btn-icon" data-bs-toggle="modal" data-bs-target="#projectModal2" title="Project Details">
                 <i class="bi bi-info-circle-fill"></i>
@@ -634,39 +726,38 @@
           </div>
         </div>
 
-        <!-- Project 3: Smart Spend -->
-        <div class="glass-card project-card tilt-card">
+        <!-- Project 5: Vendor Registration Portal -->
+        <div class="glass-card project-card tilt-card" data-project-category="web">
           <div class="project-media-wrapper">
-            <img src="assets/img/projects/smart-spend.svg" alt="Smart Spend Personal Finance Management System" class="project-media-img">
-            <span class="project-category-overlay">Java Desktop System</span>
-            <span class="project-date-overlay">May 2026</span>
+            <img src="assets/img/projects/vendor-portal.svg" alt="Vendor Registration Portal Architecture" class="project-media-img">
+            <span class="project-category-overlay">Web Platform</span>
+            <span class="project-date-overlay">Oct 2024</span>
           </div>
           <div class="project-body">
-            <h3 class="project-title">Smart Spend – Finance Manager</h3>
+            <h3 class="project-title">Vendor Registration Portal</h3>
             <p class="project-description">
-              Developed an ACID-compliant desktop financial tracking system with income/expense logging, balance calculations, and monthly report generation.
+              Engineered a secure, responsive vendor onboarding interface designed to capture and validate multi-step commercial data with high integrity.
             </p>
 
             <ul class="project-features-list">
-              <li>JavaFX rich desktop dashboard UI with responsive navigation.</li>
-              <li>JDBC connectivity to MySQL for secure transaction handling.</li>
-              <li>Real-time balance computation and automated monthly breakdowns.</li>
+              <li>Robust client-side validation rules for error prevention.</li>
+              <li>Real-time input error handling and instant feedback loops.</li>
+              <li>Accessible Bootstrap grid adaptable across desktop and mobile.</li>
             </ul>
 
             <div class="project-tech-stack">
-              <span class="project-tech-pill">Core Java</span>
-              <span class="project-tech-pill">JavaFX</span>
-              <span class="project-tech-pill">JDBC</span>
-              <span class="project-tech-pill">MySQL</span>
-              <span class="project-tech-pill">OOPs</span>
+              <span class="project-tech-pill">HTML5</span>
+              <span class="project-tech-pill">CSS3</span>
+              <span class="project-tech-pill">JavaScript</span>
+              <span class="project-tech-pill">Bootstrap</span>
             </div>
 
             <div class="project-footer-actions">
               <a href="https://github.com/kartikvairagade1122-sketch" target="_blank" rel="noopener noreferrer" class="btn-custom btn-secondary-custom flex-grow-1">
                 <i class="bi bi-github"></i>
-                <span>View Source</span>
+                <span>GitHub Profile</span>
               </a>
-              <button type="button" class="btn-icon" data-bs-toggle="modal" data-bs-target="#projectModal3" title="Project Details">
+              <button type="button" class="btn-icon" data-bs-toggle="modal" data-bs-target="#projectModal1" title="Project Details">
                 <i class="bi bi-info-circle-fill"></i>
               </button>
             </div>
@@ -1011,18 +1102,83 @@
           <img src="assets/img/projects/smart-spend.svg" alt="Smart Spend Finance Management" class="w-100 rounded mb-3 border border-secondary">
           <h6 class="text-gradient fw-bold">Project Summary &amp; Scope</h6>
           <p class="text-muted">
-            Built an enterprise-grade desktop accounting application developed in Java with a JavaFX graphical UI and MySQL database connectivity managed via JDBC. Enables users to categorize income, expenses, and generate monthly financial summaries.
+            Enterprise-grade, multi-user personal finance management system engineered with a decoupled 3-tier architecture: a JavaFX 21 desktop client communicating over REST APIs with a Spring Boot 3.3.5 + Spring Security 6.3 backend and MySQL 8.0 database managed by Flyway migrations.
           </p>
           <h6 class="text-gradient fw-bold">Key Engineering Highlights</h6>
           <ul class="text-muted small">
-            <li>Strict OOP architecture with dedicated model classes, controller logic, and database connection managers.</li>
-            <li>JDBC prepared statements for parameterized queries, eliminating SQL injection risks and ensuring transaction safety.</li>
-            <li>JavaFX visual dashboard with dynamic monthly cash flow trend analysis and real-time balance calculations.</li>
+            <li>Dual-token JWT authentication with BCrypt hashing (12 rounds) and strict multi-tenant anti-IDOR data isolation via <code>SecurityContextHolder</code>.</li>
+            <li>Zero-loss monetary precision using <code>BigDecimal</code> &amp; <code>DECIMAL(12,2)</code> with Indian Rupee (<code>₹</code>) Lakhs &amp; Crores formatting.</li>
+            <li>Real-time dashboard analytics (Pie &amp; Bar charts), category budget utilization alerts, CSV export, and Docker Compose support.</li>
           </ul>
         </div>
         <div class="modal-footer border-secondary">
-          <a href="https://github.com/kartikvairagade1122-sketch" target="_blank" rel="noopener noreferrer" class="btn-custom btn-primary-custom">
-            <i class="bi bi-github"></i> View GitHub
+          <a href="https://github.com/kartikvairagade1122-sketch/smart-spend-finance-manager" target="_blank" rel="noopener noreferrer" class="btn-custom btn-primary-custom">
+            <i class="bi bi-github"></i> View Repository
+          </a>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: NORTH & NOON -->
+  <div class="modal fade" id="projectModal4" tabindex="-1" aria-labelledby="projectModal4Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark text-light border-secondary">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title fw-bold" id="projectModal4Label">NORTH &amp; NOON — Full-Stack E-Commerce Platform</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="assets/img/projects/north-and-noon.svg" alt="NORTH &amp; NOON E-Commerce Platform" class="w-100 rounded mb-3 border border-secondary">
+          <h6 class="text-gradient fw-bold">Project Summary &amp; Scope</h6>
+          <p class="text-muted">
+            Full-stack fashion &amp; lifestyle e-commerce platform combining a Java 17 + Spring Boot 3.3.4 backend (Spring Security 6.3, Spring Data JPA, Flyway, MySQL 8.0) with a React 18 + Vite 5 customer storefront and protected Admin KPI back-office.
+          </p>
+          <h6 class="text-gradient fw-bold">Key Engineering Highlights</h6>
+          <ul class="text-muted small">
+            <li>Authoritative server-side pricing, tax, and discount execution using <code>BigDecimal</code> — client totals are never trusted.</li>
+            <li>ACID <code>@Transactional</code> checkout with variant-level optimistic locking (<code>@Version</code>) to prevent overselling under concurrency.</li>
+            <li>17 normalized 3NF relational tables managed via Flyway migrations, immutable order-item price snapshots, and interactive Swagger / OpenAPI 3.0 docs.</li>
+          </ul>
+        </div>
+        <div class="modal-footer border-secondary">
+          <a href="https://github.com/kartikvairagade1122-sketch/north-and-noon-ecommerce" target="_blank" rel="noopener noreferrer" class="btn-custom btn-primary-custom">
+            <i class="bi bi-github"></i> View Repository
+          </a>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: SAATH -->
+  <div class="modal fade" id="projectModal5" tabindex="-1" aria-labelledby="projectModal5Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark text-light border-secondary">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title fw-bold" id="projectModal5Label">SAATH — Simple Location Sharing</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="assets/img/projects/saath-location.svg" alt="SAATH Simple Location Sharing" class="w-100 rounded mb-3 border border-secondary">
+          <h6 class="text-gradient fw-bold">Project Summary &amp; Scope</h6>
+          <p class="text-muted">
+            An accessibility-first, zero-budget (<code>₹0</code>) family location-sharing web application built so elderly family members can share their exact location via a WhatsApp/SMS link with one large tap — zero app install or registration required.
+          </p>
+          <h6 class="text-gradient fw-bold">Key Engineering Highlights</h6>
+          <ul class="text-muted small">
+            <li>High-contrast elderly interface (<code>82px–108px</code> touch targets) with optional English &amp; Hindi Web Speech API voice assistance.</li>
+            <li>One-Time snapshot &amp; Live Sharing modes (15/30/60 min) using Geolocation API, Wake Lock, offline buffering, and Leaflet + OpenStreetMap tracking.</li>
+            <li>Cryptographically random invite links verified with SHA-256 hashes in Firestore Security Rules, Firebase Anonymous Auth, and automated Playwright E2E tests.</li>
+          </ul>
+        </div>
+        <div class="modal-footer border-secondary">
+          <a href="https://saath-location-sharing.web.app/" target="_blank" rel="noopener noreferrer" class="btn-custom btn-primary-custom">
+            <i class="bi bi-box-arrow-up-right"></i> Open Live Demo
+          </a>
+          <a href="https://github.com/kartikvairagade1122-sketch/saath-location-sharing" target="_blank" rel="noopener noreferrer" class="btn-custom btn-secondary-custom">
+            <i class="bi bi-github"></i> View Repository
           </a>
           <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
         </div>
